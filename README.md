@@ -1,1 +1,1 @@
-# qa-course
+some project info
